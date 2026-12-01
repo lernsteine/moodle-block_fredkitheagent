@@ -3866,3 +3866,12 @@ body.fredkitheagent-embedded-chat .fredki-course-messages {
     margin: .4rem 0 0;
     font-size: .8rem;
 }
+
+.fk-act .fk-licencehelp {
+    font-size: .9rem;
+}
+
+.fk-act .fk-licencehelp a {
+    font-weight: 500;
+    text-decoration: underline;
+}

@@ -46,6 +46,7 @@ $string['actlicencebutton'] = 'Activate licence key';
 $string['actlicenceconflict'] = 'This licence key cannot be activated for this Moodle site: it belongs to another site, the purchase is still being processed, or this site already has a package. Questions: info@lernsteine.com';
 $string['actlicenceended'] = 'The package of this licence key has ended.';
 $string['actlicenceends'] = 'cancelled, ends on {$a}; then the site continues in the free package';
+$string['actlicencehelp'] = 'No licence key yet? Packages and help:';
 $string['actlicenceintro'] = 'Do you have a licence key for a FredKI® course package? Enter it here to activate the package for this Moodle site. No new installation is needed.';
 $string['actlicencekey'] = 'Licence key';
 $string['actlicencetitle'] = 'Licence key';

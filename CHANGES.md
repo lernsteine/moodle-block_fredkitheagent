@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.9.5 (2026-12-01)
+
+* Activation page: below the licence key text there is now a link to packages and help on
+  fredki.com/fredki-und-moodle, so sites without a licence key know where to find one (both editions).
+
 ## 1.9.4 (2026-11-24)
 
 * Quieter synchronisation: the progress page between two stages (only shown when the background transfer in the block
